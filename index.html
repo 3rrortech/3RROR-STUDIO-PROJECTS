@@ -1,0 +1,253 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <meta name="theme-color" content="#f7f3ed">
+  <title>Nkundzana Events and Decor | Beautifully Designed Moments</title>
+  <meta name="description" content="Nkundzana Events and Decor creates beautiful settings for weddings, birthdays, celebrations and special occasions. Enquire on WhatsApp.">
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link href="https://fonts.googleapis.com/css2?family=DM+Sans:wght@400;500;600;700&family=Playfair+Display:wght@500;600;700&display=swap" rel="stylesheet">
+  <style>
+    :root {
+      --paper: #f7f3ed;
+      --cream: #eee6dc;
+      --ink: #29251f;
+      --muted: #766e64;
+      --gold: #a8875b;
+      --line: rgba(41,37,31,.14);
+      --white: #fffdf9;
+      --shadow: 0 18px 55px rgba(46,37,26,.10);
+    }
+    * { box-sizing: border-box; }
+    html { scroll-behavior: smooth; }
+    body { margin: 0; background: var(--paper); color: var(--ink); font-family: "DM Sans", sans-serif; }
+    a { color: inherit; text-decoration: none; }
+    img { display: block; width: 100%; height: 100%; object-fit: cover; }
+    .wrap { width: min(1160px, calc(100% - 44px)); margin: auto; }
+    .eyebrow { color: var(--gold); text-transform: uppercase; letter-spacing: .2em; font-size: .68rem; font-weight: 700; }
+    h1,h2,h3,p { margin-top: 0; }
+    h1,h2,h3 { font-family: "Playfair Display", Georgia, serif; font-weight: 500; }
+    h2 { font-size: clamp(2.2rem, 5vw, 3.7rem); line-height: 1.08; margin: 14px 0 18px; }
+    .topbar { height: 82px; display: flex; align-items: center; border-bottom: 1px solid var(--line); position: relative; z-index: 5; }
+    .nav { display: flex; align-items: center; justify-content: space-between; gap: 24px; }
+    .brand { display: flex; align-items: center; gap: 12px; }
+    .brand-mark { width: 38px; height: 38px; border: 1px solid var(--gold); border-radius: 50%; display: grid; place-items: center; color: var(--gold); font-family: "Playfair Display", serif; font-size: 1.1rem; }
+    .brand-name { font-family: "Playfair Display", serif; font-size: 1.08rem; line-height: 1.05; letter-spacing: .01em; }
+    .brand-name small { display: block; font-family: "DM Sans", sans-serif; color: var(--muted); font-size: .55rem; letter-spacing: .22em; text-transform: uppercase; margin-top: 5px; }
+    .navlinks { display: flex; gap: 27px; align-items: center; font-size: .78rem; color: #514a42; }
+    .navlinks a:hover { color: var(--gold); }
+    .btn { display: inline-flex; align-items: center; justify-content: center; gap: 10px; padding: 15px 21px; background: var(--ink); color: white; text-transform: uppercase; letter-spacing: .11em; font-size: .66rem; font-weight: 700; border: 1px solid var(--ink); transition: .25s; }
+    .btn:hover { background: var(--gold); border-color: var(--gold); transform: translateY(-2px); }
+    .btn.light { background: transparent; color: var(--ink); border-color: rgba(41,37,31,.35); }
+    .btn.light:hover { color: white; }
+    .hero { padding: 48px 0 70px; }
+    .hero-grid { display: grid; grid-template-columns: .88fr 1.12fr; gap: 48px; align-items: center; }
+    .hero-copy { padding: 25px 0 25px 2px; }
+    .hero h1 { font-size: clamp(3.25rem, 7.3vw, 6.4rem); line-height: .98; letter-spacing: -.045em; margin: 18px 0 24px; }
+    .hero h1 em { color: var(--gold); font-weight: 500; }
+    .hero-copy p { color: var(--muted); max-width: 420px; line-height: 1.85; font-size: .94rem; margin-bottom: 30px; }
+    .hero-actions { display: flex; flex-wrap: wrap; gap: 12px; }
+    .hero-visual { position: relative; height: min(610px, 62vw); min-height: 420px; }
+    .hero-main { width: 78%; height: 88%; margin-left: auto; box-shadow: var(--shadow); }
+    .hero-inset { position: absolute; width: 43%; height: 42%; left: 0; bottom: 0; border: 9px solid var(--paper); box-shadow: var(--shadow); }
+    .hero-note { position: absolute; right: -3px; bottom: 7%; background: var(--white); padding: 17px 20px; box-shadow: var(--shadow); font-family: "Playfair Display", serif; font-size: 1rem; }
+    .hero-note span { display: block; color: var(--gold); font-family: "DM Sans", sans-serif; font-size: .58rem; letter-spacing: .16em; text-transform: uppercase; margin-top: 5px; }
+    .intro { padding: 74px 0; background: var(--cream); text-align: center; }
+    .intro p { max-width: 680px; margin: 0 auto; color: var(--muted); line-height: 1.9; }
+    .services { padding: 94px 0 100px; }
+    .section-head { display: flex; justify-content: space-between; align-items: end; gap: 25px; margin-bottom: 38px; }
+    .section-head h2 { max-width: 540px; margin-bottom: 0; }
+    .section-head p { max-width: 310px; color: var(--muted); line-height: 1.7; font-size: .85rem; margin-bottom: 4px; }
+    .service-grid { display: grid; grid-template-columns: repeat(3, 1fr); gap: 18px; }
+    .service { background: var(--white); }
+    .service-photo { height: 310px; overflow: hidden; }
+    .service-photo img { transition: transform .6s; }
+    .service:hover img { transform: scale(1.045); }
+    .service-info { padding: 22px 22px 25px; }
+    .service-info h3 { font-size: 1.5rem; margin-bottom: 8px; }
+    .service-info p { color: var(--muted); font-size: .82rem; line-height: 1.7; margin: 0; }
+    .portfolio { background: #29251f; color: var(--white); padding: 92px 0 100px; }
+    .portfolio .eyebrow { color: #c9a779; }
+    .portfolio .section-head p { color: #c2b9ad; }
+    .gallery { display: grid; grid-template-columns: 1.1fr .9fr .9fr; grid-template-rows: 250px 250px; gap: 13px; }
+    .gallery figure { margin: 0; position: relative; overflow: hidden; background: #51483d; }
+    .gallery figure:first-child { grid-row: span 2; }
+    .gallery img { transition: transform .6s; }
+    .gallery figure:hover img { transform: scale(1.05); }
+    .gallery figcaption { position: absolute; left: 0; right: 0; bottom: 0; padding: 35px 18px 17px; background: linear-gradient(transparent,rgba(0,0,0,.72)); font-family: "Playfair Display", serif; font-size: 1.15rem; }
+    .story { padding: 100px 0; }
+    .story-grid { display: grid; grid-template-columns: 1fr 1fr; gap: 75px; align-items: center; }
+    .story-photo { height: 530px; position: relative; }
+    .story-photo img { box-shadow: var(--shadow); }
+    .story-photo:after { content: ""; position: absolute; z-index: -1; left: 22px; top: 22px; right: -22px; bottom: -22px; border: 1px solid var(--gold); }
+    .story-copy p { color: var(--muted); line-height: 1.9; font-size: .9rem; }
+    .signature { color: var(--gold); font-family: "Playfair Display", serif; font-style: italic; font-size: 1.5rem; margin: 25px 0 4px; }
+    .signature-label { font-size: .65rem; color: var(--muted); text-transform: uppercase; letter-spacing: .16em; }
+    .promise { background: var(--cream); padding: 76px 0; }
+    .promise-grid { display: grid; grid-template-columns: repeat(3,1fr); gap: 35px; text-align: center; }
+    .promise-item .num { font-family: "Playfair Display", serif; font-size: 2rem; color: var(--gold); }
+    .promise-item h3 { font-size: 1.3rem; margin: 10px 0; }
+    .promise-item p { color: var(--muted); font-size: .8rem; line-height: 1.7; max-width: 260px; margin: auto; }
+    .contact { padding: 95px 0; text-align: center; background: var(--white); }
+    .contact h2 { max-width: 700px; margin: 15px auto 18px; }
+    .contact p { color: var(--muted); line-height: 1.8; max-width: 540px; margin: 0 auto 28px; }
+    .contact .btn { min-width: 230px; }
+    footer { background: #24211d; color: #eee6dc; padding: 32px 0; }
+    .footer-inner { display: flex; justify-content: space-between; align-items: center; gap: 20px; }
+    footer .brand-name small { color: #bdb3a6; }
+    footer p { color: #bdb3a6; font-size: .7rem; margin: 0; }
+    .float-wa { position: fixed; z-index: 10; right: 20px; bottom: 20px; width: 58px; height: 58px; border-radius: 50%; display: grid; place-items: center; background: #1fbd65; color: white; box-shadow: 0 8px 25px #0003; font-size: 1.55rem; }
+    .float-wa:hover { transform: translateY(-3px); }
+    @media (max-width: 800px) {
+      .wrap { width: min(100% - 34px, 600px); }
+      .topbar { height: 72px; }
+      .navlinks { display: none; }
+      .hero { padding: 30px 0 55px; }
+      .hero-grid { grid-template-columns: 1fr; gap: 28px; }
+      .hero-copy { padding: 10px 0 0; }
+      .hero h1 { font-size: clamp(3.3rem, 15vw, 5.3rem); }
+      .hero-visual { height: 430px; min-height: 0; }
+      .hero-main { width: 83%; height: 88%; }
+      .hero-inset { width: 43%; height: 40%; }
+      .hero-note { right: 0; bottom: 5%; }
+      .intro { padding: 60px 0; }
+      .services,.portfolio,.story,.contact { padding: 70px 0; }
+      .section-head { display: block; }
+      .section-head p { margin-top: 17px; }
+      .service-grid { grid-template-columns: 1fr 1fr; gap: 12px; }
+      .service-photo { height: 230px; }
+      .service-info { padding: 17px 15px 20px; }
+      .service-info h3 { font-size: 1.25rem; }
+      .gallery { grid-template-columns: 1fr 1fr; grid-template-rows: 230px 180px 180px; }
+      .gallery figure:first-child { grid-row: span 2; }
+      .story-grid { grid-template-columns: 1fr; gap: 55px; }
+      .story-photo { height: 430px; margin-right: 15px; }
+      .promise-grid { grid-template-columns: 1fr; gap: 34px; }
+      .footer-inner { flex-direction: column; align-items: flex-start; }
+    }
+    @media (max-width: 430px) {
+      .service-grid { grid-template-columns: 1fr; }
+      .service-photo { height: 290px; }
+      .gallery { grid-template-rows: 200px 155px 155px; gap: 8px; }
+      .hero-visual { height: 350px; }
+      .hero-note { font-size: .85rem; padding: 13px 15px; }
+      .btn { padding: 14px 16px; }
+    }
+  </style>
+</head>
+<body>
+  <header class="topbar">
+    <div class="wrap nav">
+      <a class="brand" href="#home" aria-label="Nkundzana Events and Decor home">
+        <span class="brand-mark">N</span>
+        <span class="brand-name">Nkundzana<small>Events &amp; Decor</small></span>
+      </a>
+      <nav class="navlinks" aria-label="Main navigation">
+        <a href="#services">Services</a><a href="#work">Our Work</a><a href="#story">Our Story</a><a href="#contact">Contact</a>
+      </nav>
+      <a class="btn" href="https://wa.me/27847520814?text=Hello%20Nkundzana%20Events%20and%20Decor%2C%20I%27d%20like%20to%20enquire%20about%20decor." target="_blank" rel="noopener">Enquire on WhatsApp</a>
+    </div>
+  </header>
+
+  <main>
+    <section class="hero" id="home">
+      <div class="wrap hero-grid">
+        <div class="hero-copy">
+          <div class="eyebrow">Thoughtfully styled. Beautifully remembered.</div>
+          <h1>Every detail.<br><em>Every moment.</em><br>Beautiful.</h1>
+          <p>From intimate celebrations to unforgettable occasions, we create thoughtful event settings that bring your vision to life and make every moment feel special.</p>
+          <div class="hero-actions">
+            <a class="btn" href="https://wa.me/27847520814?text=Hello%20Nkundzana%20Events%20and%20Decor%2C%20I%27d%20like%20to%20discuss%20an%20event." target="_blank" rel="noopener">Plan your event ↗</a>
+            <a class="btn light" href="#work">Explore our work</a>
+          </div>
+        </div>
+        <div class="hero-visual">
+          <div class="hero-main"><img src="https://images.unsplash.com/photo-1519741497674-611481863552?auto=format&fit=crop&w=1200&q=85" alt="Elegant wedding reception decor"></div>
+          <div class="hero-inset"><img src="https://images.unsplash.com/photo-1464366400600-7168b8af9bc3?auto=format&fit=crop&w=700&q=85" alt="Beautifully styled celebration table"></div>
+          <div class="hero-note">Made for your moment<span>Nkundzana Events &amp; Decor</span></div>
+        </div>
+      </div>
+    </section>
+
+    <section class="intro">
+      <div class="wrap">
+        <div class="eyebrow">More than decoration</div>
+        <h2>We set the scene for<br>your special moments.</h2>
+        <p>Good decor does more than fill a space. It creates atmosphere, brings people together and gives you a setting worth remembering. Tell us what you're celebrating — we'll help bring the vision together.</p>
+      </div>
+    </section>
+
+    <section class="services" id="services">
+      <div class="wrap">
+        <div class="section-head">
+          <div><div class="eyebrow">What we do</div><h2>Beautiful settings<br>for every occasion.</h2></div>
+          <p>Whether you're planning an elegant wedding or a joyful birthday, let's create a look that feels right for your occasion.</p>
+        </div>
+        <div class="service-grid">
+          <article class="service"><div class="service-photo"><img src="https://images.unsplash.com/photo-1519225421980-715cb0215aed?auto=format&fit=crop&w=900&q=85" alt="Wedding reception decoration"></div><div class="service-info"><h3>Wedding Decor</h3><p>Romantic ceremony and reception styling for a day you'll always remember.</p></div></article>
+          <article class="service"><div class="service-photo"><img src="https://images.unsplash.com/photo-1530103862676-de8c9debad1d?auto=format&fit=crop&w=900&q=85" alt="Birthday party balloons and decorations"></div><div class="service-info"><h3>Birthday Celebrations</h3><p>Personalised backdrops, statement details and joyful party settings.</p></div></article>
+          <article class="service"><div class="service-photo"><img src="https://images.unsplash.com/photo-1511795409834-ef04bbd61622?auto=format&fit=crop&w=900&q=85" alt="Elegant event table setting"></div><div class="service-info"><h3>Special Occasions</h3><p>Thoughtful decor for anniversaries, showers, family gatherings and more.</p></div></article>
+        </div>
+      </div>
+    </section>
+
+    <section class="portfolio" id="work">
+      <div class="wrap">
+        <div class="section-head">
+          <div><div class="eyebrow">A little inspiration</div><h2>Moments, styled<br>with intention.</h2></div>
+          <p>A glimpse of the atmosphere and details we love. This gallery can be updated with Sive's own event photographs.</p>
+        </div>
+        <div class="gallery">
+          <figure><img src="https://images.unsplash.com/photo-1519741497674-611481863552?auto=format&fit=crop&w=1000&q=85" alt="Wedding ceremony floral styling"><figcaption>Wedding celebrations</figcaption></figure>
+          <figure><img src="https://images.unsplash.com/photo-1464366400600-7168b8af9bc3?auto=format&fit=crop&w=800&q=85" alt="Elegant table styling"><figcaption>Table details</figcaption></figure>
+          <figure><img src="https://images.unsplash.com/photo-1530103862676-de8c9debad1d?auto=format&fit=crop&w=800&q=85" alt="Party decoration"><figcaption>Birthday moments</figcaption></figure>
+          <figure><img src="https://images.unsplash.com/photo-1478146896981-b80fe463b330?auto=format&fit=crop&w=800&q=85" alt="Celebration venue"><figcaption>Special occasions</figcaption></figure>
+          <figure><img src="https://images.unsplash.com/photo-1507504031003-b417219a0e?auto=format&fit=crop&w=800&q=85" alt="Event reception styling"><figcaption>Beautiful spaces</figcaption></figure>
+        </div>
+      </div>
+    </section>
+
+    <section class="story" id="story">
+      <div class="wrap story-grid">
+        <div class="story-photo"><img src="https://images.unsplash.com/photo-1523438885200-e635ba2c371e?auto=format&fit=crop&w=1000&q=85" alt="Carefully arranged wedding decor details"></div>
+        <div class="story-copy">
+          <div class="eyebrow">The people behind the details</div>
+          <h2>A vision built around making moments special.</h2>
+          <p>Nkundzana Events and Decor is led by Sive Nkundzana, with a passion for bringing ideas to life through thoughtful event styling and beautiful details.</p>
+          <p>Every celebration has its own story. Our aim is to understand your vision, pay attention to the little things and help create an atmosphere you and your guests will remember.</p>
+          <div class="signature">Sive Nkundzana</div>
+          <div class="signature-label">Founder · Nkundzana Events and Decor</div>
+        </div>
+      </div>
+    </section>
+
+    <section class="promise">
+      <div class="wrap promise-grid">
+        <div class="promise-item"><div class="num">01</div><h3>Your vision comes first</h3><p>We listen to your ideas and work towards a look that reflects your occasion.</p></div>
+        <div class="promise-item"><div class="num">02</div><h3>Care in every detail</h3><p>From the overall setting to the finishing touches, details matter.</p></div>
+        <div class="promise-item"><div class="num">03</div><h3>Made for your moment</h3><p>Every event is different, and your decor should feel personal to you.</p></div>
+      </div>
+    </section>
+
+    <section class="contact" id="contact">
+      <div class="wrap">
+        <div class="eyebrow">Let's create something beautiful</div>
+        <h2>Tell us what you're celebrating.</h2>
+        <p>Have a date in mind or just an idea you'd love to explore? Send us a WhatsApp message and let's start planning your event.</p>
+        <a class="btn" href="https://wa.me/27847520814?text=Hello%20Sive%2C%20I%27m%20interested%20in%20decor%20for%20an%20upcoming%20event.%20Can%20we%20discuss%3F" target="_blank" rel="noopener">Chat with us on WhatsApp ↗</a>
+      </div>
+    </section>
+  </main>
+
+  <footer>
+    <div class="wrap footer-inner">
+      <a class="brand" href="#home"><span class="brand-mark">N</span><span class="brand-name">Nkundzana<small>Events &amp; Decor</small></span></a>
+      <p>© <span id="year"></span> Nkundzana Events and Decor. Made for meaningful moments.</p>
+    </div>
+  </footer>
+  <a class="float-wa" href="https://wa.me/27847520814?text=Hello%20Nkundzana%20Events%20and%20Decor!" target="_blank" rel="noopener" aria-label="Chat to Nkundzana Events and Decor on WhatsApp">✆</a>
+  <script>document.getElementById('year').textContent = new Date().getFullYear();</script>
+</body>
+</html>
